@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Product Grid</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: white;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .container {
+      border: 1px solid black;
+      padding: 15px;
+      max-width: 850px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 18px;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    .product-card {
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      padding: 15px 8px;
+      text-align: center;
+      box-shadow: 0 2px 5px #ddd;
+    }
+
+    .product-card h3 {
+      font-size: 14px;
+      margin: 8px 0;
+    }
+
+    .product-card p {
+      font-size: 11px;
+      color: gray;
+    }
+
+    /* Tablet View */
+    @media (max-width: 1024px) {
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* Mobile View */
+    @media (max-width: 600px) {
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Responsive Product Grid</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <p>Product 1</p>
+        <h3>Product 1</h3>
+        <p>High-quality cotton wear.</p>
+        <b>&#8377;499</b>
+      </div>
+      <div class="product-card">
+        <p>Product 2</p>
+        <h3>Product 2</h3>
+        <p>Stylish and comfortable wear.</p>
+        <b>&#8377;599</b>
+      </div>
+      <div class="product-card">
+        <p>Product 3</p>
+        <h3>Product 3</h3>
+        <p>Lightweight and durable.</p>
+        <b>&#8377;399</b>
+      </div>
+      <div class="product-card">
+        <p>Product 4</p>
+        <h3>Product 4</h3>
+        <p>Trendy design and premium style.</p>
+        <b>&#8377;699</b>
+      </div>
+    </div>
+  </div>
+
+  <h1>
+    Name - Saumya Gautam<br>
+    Admission No - 2026B15410209<br>
+    Branch - CSE DS 3
+  </h1>
+</body>
+</html>ks

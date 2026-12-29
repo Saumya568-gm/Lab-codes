@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration Form</title>
+</head>
+<body>
+  <div style="border: 1px solid black; padding: 10px; width: 850px; min-height: 390px;">
+    <h2 align="center">Student Registration Form</h2>
+    <hr>
+
+    <form>
+      Full Name:
+      <input type="text" name="fullname" placeholder="Enter your full name" required>
+      <br><br>
+
+      Email:
+      <input type="email" name="email" placeholder="Enter valid email address" required>
+      <br><br>
+
+      Password:
+      <input type="password" name="password" placeholder="Enter password" required>
+      <br><br>
+
+      Gender:
+      <input type="radio" name="gender" value="Male"> Male
+      <input type="radio" name="gender" value="Female"> Female
+      <input type="radio" name="gender" value="Other"> Other
+      <br><br>
+
+      Course:
+      <select name="course">
+        <option value="">-- Select Course --</option>
+        <option>B.Tech</option>
+        <option>BCA</option>
+        <option>MCA</option>
+        <option>BBA</option>
+      </select>
+      <br><br>
+
+      Contact No:
+      <input type="tel" name="contact" placeholder="Enter phone number">
+      <br><br>
+
+      Address:<br>
+      <textarea name="address" rows="4" cols="25" placeholder="Enter your address"></textarea>
+      <br><br>
+
+      <input type="submit" value="Register">
+      <input type="reset" value="Clear">
+    </form>
+
+    <br>
+    <hr>
+    <p align="center">&copy; 2026 Student Registration Portal</p>
+  </div>
+
+  <h2>
+    Name-Saumya Gautam<br>
+    Admission number-2026B15410209<br>
+    Branch-CSE DS 3
+  </h2>
+</body>
+</html>
