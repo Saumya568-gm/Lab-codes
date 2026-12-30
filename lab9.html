@@ -1,128 +1,111 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Responsive E-commerce Navbar</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+    <title>Online Book Store</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    body {
-      font-family: Arial, sans-serif;
-      background-color: white;
-      padding: 20px;
-    }
+    <style>
+        body {
+            font-family: Arial;
+            background-color: white;
+            margin: 20px;
+        }
 
-    .navbar {
-      background-color: black;
-      color: white;
-      padding: 15px 25px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-    }
+        header {
+            background-color: chocolate;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
 
-    .logo {
-      font-size: 22px;
-      font-weight: bold;
-    }
+        .container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
 
-    .menu {
-      display: flex;
-      gap: 25px;
-      list-style: none;
-    }
+        .box {
+            background-color: #f5e6d3;
+            text-align: center;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 2px 2px 6px lightgray;
+        }
 
-    .menu a {
-      color: white;
-      text-decoration: none;
-      font-size: 15px;
-    }
+        .box h3 {
+            color: #493b30;
+        }
 
-    .menu a:hover {
-      color: orange;
-    }
+        .price {
+            color: green;
+            font-weight: bold;
+            font-size: 18px;
+        }
 
-    .buttons {
-      display: flex;
-      gap: 10px;
-    }
+        @media screen and (max-width: 900px) {
+            .container {
+                grid-template-columns: repeat(2, 1fr);
+            }
 
-    .buttons button {
-      padding: 8px 15px;
-      border: none;
-      border-radius: 4px;
-      cursor: pointer;
-    }
+            header {
+                background-color: green;
+            }
+        }
 
-    .cart {
-      background-color: orange;
-      color: white;
-    }
+        @media screen and (max-width: 600px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
 
-    .login {
-      background-color: white;
-      color: black;
-    }
-
-    .welcome {
-      margin-top: 20px;
-    }
-
-    @media (max-width: 768px) {
-      .navbar {
-        flex-direction: column;
-        gap: 15px;
-      }
-
-      .menu {
-        flex-wrap: wrap;
-        justify-content: center;
-      }
-    }
-
-    @media (max-width: 600px) {
-      .menu {
-        flex-direction: column;
-        align-items: center;
-        gap: 12px;
-      }
-
-      .buttons {
-        justify-content: center;
-      }
-    }
-  </style>
+            header {
+                background-color: blue;
+            }
+        }
+    </style>
 </head>
+
 <body>
-  <nav class="navbar">
-    <div class="logo">ShopEasy</div>
-    <ul class="menu">
-      <li><a href="#">Home</a></li>
-      <li><a href="#">Products</a></li>
-      <li><a href="#">Categories</a></li>
-      <li><a href="#">About</a></li>
-    </ul>
-    <div class="buttons">
-      <button type="button" class="cart">Cart</button>
-      <button type="button" class="login">Login</button>
+
+    <header>
+        Online Book Store
+    </header>
+
+    <div class="container">
+
+        <div class="box">
+            <h3>Python</h3>
+            <p class="price">₹499</p>
+        </div>
+
+        <div class="box">
+            <h3>Java</h3>
+            <p class="price">₹599</p>
+        </div>
+
+        <div class="box">
+            <h3>Web Design</h3>
+            <p class="price">₹399</p>
+        </div>
+
+        <div class="box">
+            <h3>Databases</h3>
+            <p class="price">₹449</p>
+        </div>
+
+        <div class="box">
+            <h3>Networks</h3>
+            <p class="price">₹549</p>
+        </div>
+
+        <div class="box">
+            <h3>AI Basics</h3>
+            <p class="price">₹349</p>
+        </div>
+
     </div>
-  </nav>
 
-  <div class="welcome">
-    <h2>Welcome to ShopEase!</h2>
-    <p>Your one-stop destination for all shopping needs.</p>
-  </div>
-
-  <h5>
-    Name - Saumya Gautam<br>
-    Admission No - 2026B15410209<br>
-    Branch - CSE DS 3
-  </h5>
 </body>
 </html>
